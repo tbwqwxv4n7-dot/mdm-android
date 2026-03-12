@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- Permite bloquear a tela do dispositivo -->
+        <force-lock />
+        <!-- Permite apagar todos os dados (factory reset) -->
+        <wipe-data />
+        <!-- Permite definir políticas de senha -->
+        <limit-password />
+        <!-- Permite monitorar tentativas de desbloqueio -->
+        <watch-login />
+        <!-- Permite definir tempo de expiração da senha -->
+        <expire-password />
+        <!-- Permite desativar a câmera -->
+        <disable-camera />
+        <!-- Permite criptografia do armazenamento -->
+        <encrypted-storage />
+    </uses-policies>
+</device-admin>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MDM Agent</string>
+    <string name="device_admin_description">O MDM Agent precisa de permissões de administrador para gerenciar este dispositivo remotamente, incluindo bloqueio de tela, políticas de senha e localização.</string>
+    <string name="notification_channel_name">MDM Agent</string>
+    <string name="notification_channel_description">Notificações do agente MDM</string>
+    <string name="location_notification_title">MDM Agent Ativo</string>
+    <string name="location_notification_text">Monitorando localização do dispositivo</string>
+</resources>
